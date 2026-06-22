@@ -14,6 +14,8 @@ build/
 dist/
 tmp/
 output/
+*.mp4
+!streamer/testdata/dog.mp4
 go-breeders/tmp/
 go-breeders/build/
 go-breeders-remote/tmp/

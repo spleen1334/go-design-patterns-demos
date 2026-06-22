@@ -1,0 +1,19 @@
+version: '3'
+
+tasks:
+
+  clean:
+    cmds:
+      - rm -rf ./testdata/output
+
+  test:
+    cmds:
+      - go test -v -race .
+
+  test-integration:
+    cmds:
+      - go test -v -tags=integration ./...
+
+  coverage:
+    cmds:
+      - go test -tags=integration -coverprofile=coverage.out ./... && go tool cover -html=coverage.out
