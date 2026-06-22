@@ -1,0 +1,46 @@
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+
+# Build and generated output
+bin/
+build/
+dist/
+tmp/
+output/
+go-breeders/tmp/
+go-breeders/build/
+go-breeders-remote/tmp/
+streamer/tmp/
+streamer/output/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keyinfo
+!streamer/testdata/keys/*.keyinfo
+
+# Local database/service data
+db-data/
+data/
+mysql-data/
+postgres-data/
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
